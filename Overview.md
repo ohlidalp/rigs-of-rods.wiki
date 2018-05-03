@@ -19,10 +19,10 @@ I have a tendency to code faster than think, so I always end up having ton of av
 * **water-code-cleanup** A few good looking cleanups, seems to already be part of 'dev-master-v4', why is it still here?
 * **fix-terrn-load-crashes** ?
 * **stuntport** A hot-headed idea to patch StuntRally's editor on top of RoR. IIRC doesn't build.
-* **rorconfig-inputmap-returns-v2** Attempt to port 0.38x's RoRConfig key-binding functionality to current RoRConfig. Obsolete since we now have new 'Settings' dialog with 'Controls' tab - keybinding should go there instead.
+* **rorconfig-inputmap-returns-v2** See https://github.com/RigsOfRods/rigs-of-rods/pull/1278 - Attempt to port 0.38x's RoRConfig key-binding functionality to current RoRConfig. Obsolete since we now have new 'Settings' dialog with 'Controls' tab - keybinding should go there instead.
 * **Ogre-2.1** ? some test
 * **dear-imgui** New ingame top menubar, mainmenu, skeletonview, see https://github.com/RigsOfRods/rigs-of-rods/pull/1333 - note the branch was truncated since then, some commits (DearIMGUI support, multiplayer selector, settings window) were merged to upstream and removed.
-* **rorconfig-inputmappings-2017** Attempt to port 0.38x's RoRConfig key-binding functionality to current RoRConfig. Obsolete since we now have new 'Settings' dialog with 'Controls' tab - keybinding should go there instead.
+* **rorconfig-inputmappings-2017** See https://github.com/RigsOfRods/rigs-of-rods/pull/1278 - Attempt to port 0.38x's RoRConfig key-binding functionality to current RoRConfig. Obsolete since we now have new 'Settings' dialog with 'Controls' tab - keybinding should go there instead.
 
 TODO:
 ```
