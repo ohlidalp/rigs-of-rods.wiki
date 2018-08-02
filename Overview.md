@@ -10,7 +10,6 @@ I have a tendency to code faster than think, so I always end up having ton of av
 * **macroscripts-v2**: Put off, see 'macroscripts'
 * **macroscripts**: Research for possible benchmarking feature (input recording/playback controlled from ingame console), put off until it's possible to implement (requires input processing to be done or per-physics-frame basis)
 * **devmaster4-softbody-ptr-removal-UNTESTED**: An idea of type "write code first, use it later". I wanted to create a data-structure-independent API for accessing softbody data, future proofed for SIMD. Obsoleted by much smarter 'slim-softbody' branch which does the actual useful data reorganization.
-* **devmaster4-softbody-ptr-removal** Obsolete
 * **v048-fixes** To be revisited.
 * **dev-v4-terrain-UNTESTED** Refactors of terrain processing: Separate fileformat parsers and smarter statup logic. Not part of dev-master-v4 because it introduces new files => change to CMakeFiles => regen of VisualStudio project. Will be used later when current work is fully debugged.
 * **water-code-cleanup** A few good looking cleanups, seems to already be part of 'dev-master-v4', why is it still here?
