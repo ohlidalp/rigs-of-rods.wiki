@@ -2,10 +2,7 @@ Hi, I'm the lead developer of Rigs of Rods and this is where I plot to take over
 
 I have a tendency to code faster than think, so I always end up having ton of average-quality branches, which I eventually partially recycle and throw away. Lately I've been keeping this under control using 'dev-master-v4' branch (changes ready for public testing and merge) and a small set of sub-branches. Here's an overview (05/2018):
 * **master**: Outdated clone of upstream/master, I don't commit here
-* **dev-master-7**: A "development master branch" - currently containing some DearIMGUI enhancements (top menubar, mainmenu, pausemenu), many refactors from branch "slim-softbody" and a "project AsyncScene" remake of main simulation loop - see comments in code, theres plenty!
-* **devmaster4-async-gfx**: The tip of all my work. See comments in 'RoRFrameListener.h' for info.
-* **devmaster4-slim-softbody**: Predecessor of 'devmaster4-async-gfx', could be deleted.
-
+* **dev-master-7**: A "development master branch" containing stable (tested) changes - currently containing some DearIMGUI enhancements (top menubar, mainmenu, pausemenu), many refactors from branch "slim-softbody" and a "project AsyncScene" remake of main simulation loop - see comments in code, theres plenty!
 * **devmaster4-interbeams**: Research, just added code comments, to be used later
 * **GfxScene-tested-glitchy**: Obsolete, see 'softbody-ptr-removal'
 * **devmaster4-GfxScene-UNTESTED2**: Obsolete, see 'softbody-ptr-removal'
