@@ -4,7 +4,6 @@ I have a tendency to code faster than think, so I always end up having ton of av
 * **master**: Outdated clone of upstream/master, I don't commit here
 * **dev-master-7**: A "development master branch" containing stable (tested) changes - currently containing some DearIMGUI enhancements (top menubar, mainmenu, pausemenu), many refactors from branch "slim-softbody" and a "project AsyncScene" remake of main simulation loop - see comments in code, theres plenty!
 * **devmaster4-interbeams**: Research, just added code comments, to be used later
-* **GfxScene-tested-glitchy**: Obsolete, see 'softbody-ptr-removal'
 * **devmaster4-GfxScene-UNTESTED2**: Obsolete, see 'softbody-ptr-removal'
 * **devmaster4-InputEngine-(mar31)**: Attempt to clean up InputManager, changes merged from very old branches, causes some glitches, to be revisited.
 * **devmaster4-GfxScene-UNTESTED**: obsolete, see 'softbody-ptr-removal'
